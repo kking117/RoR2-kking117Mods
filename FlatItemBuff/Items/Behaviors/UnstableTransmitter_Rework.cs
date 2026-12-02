@@ -310,7 +310,7 @@ namespace FlatItemBuff.Items.Behaviors
 			directorSpawnRequest.summonerBodyObject = base.gameObject;
 			directorSpawnRequest.onSpawnedServer = (Action<SpawnCard.SpawnResult>)Delegate.Combine(directorSpawnRequest.onSpawnedServer, new Action<SpawnCard.SpawnResult>(delegate (SpawnCard.SpawnResult result)
 			{
-				if (!result.success)
+				if (!result.success && result.spawnedInstance)
 				{
 					return;
 				}

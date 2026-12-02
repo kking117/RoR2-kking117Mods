@@ -193,10 +193,10 @@ namespace FlatItemBuff.Items
 				UnityEngine.Debug.LogError(MainPlugin.MODNAME + ": " + LogName + " - IL_OnTakeDamage A - IL Hook failed");
 			}
 
-			//Num16 = The number of delayed hits we should take based on our item count.
+			//Num19 = The number of delayed hits we should take based on our item count.
 			//Setting this to 0 so we can run our own code.
 			if (ilcursor.TryGotoNext(
-				x => x.MatchStloc(79)
+				x => x.MatchStloc(80)
 			))
 			{
 				ilcursor.Index -= 7;

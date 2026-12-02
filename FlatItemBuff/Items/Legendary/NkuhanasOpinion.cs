@@ -336,7 +336,7 @@ namespace FlatItemBuff.Items
 			//num3 = the final healing value, before it gets capped and certain post heal effects happen.
 			if (LifeSteal > 0f && ilcursor.TryGotoNext(
 				x => x.MatchLdarg(1),
-				x => x.MatchStloc(3)
+				x => x.MatchStloc(4)
 			))
             {
 				ilcursor.Index += 1;
