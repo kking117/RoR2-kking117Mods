@@ -1,3 +1,9 @@
+**1.29.1**
+
+```
+- Fixed broken IL in RoR2 v1.5.1, specifically Warped Echo, Aegis and N'kuhana's Opinion changes.
+```
+
 **1.29.0**
 
 Updated to work with Hallowed Concepts.
